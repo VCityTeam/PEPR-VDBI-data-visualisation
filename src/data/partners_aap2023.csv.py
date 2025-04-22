@@ -1,7 +1,7 @@
 import sys
 import logging
 import csv
-from siret_utils import queryRE
+from siret_utils import queryRE, formatReResponse
 
 
 def main():
@@ -27,6 +27,7 @@ def main():
         (
             "siret",
             "nom_complet",
+            "source_label",
             "nature_juridique",
             "latitude",
             "longitude",
@@ -56,63 +57,36 @@ def main():
         if coordinating_partner != "":
             response = queryRE(coordinating_partner)
             if response is not None:
-                for result in response["results"]:
-                    partner_data += [
-                        (
-                            result["siege"]["siret"],
-                            result["nom_complet"],
-                            result["nature_juridique"],
-                            result["siege"]["latitude"],
-                            result["siege"]["longitude"],
-                            result["siege"]["libelle_commune"],
-                            result["siege"]["commune"],
-                            project_name,  # project name
-                            True,  # project coordinator?
-                        )
-                    ]
+                formatted_response = formatReResponse(
+                    response, coordinating_partner, project_name
+                )
+                if formatted_response is not None:
+                    partner_data += [formatted_response]
 
         # get institutional partners
         institutional_partner = row[3].strip()
         if institutional_partner != "":
             response = queryRE(institutional_partner)
             if response is not None:
-                for result in response["results"]:
-                    partner_data += [
-                        (
-                            result["siege"]["siret"],
-                            result["nom_complet"],
-                            result["nature_juridique"],
-                            result["siege"]["latitude"],
-                            result["siege"]["longitude"],
-                            result["siege"]["libelle_commune"],
-                            result["siege"]["commune"],
-                            project_name,  # project name
-                            False,  # project coordinator?
-                        )
-                    ]
+                formatted_response = formatReResponse(
+                    response, institutional_partner, project_name
+                )
+                if formatted_response is not None:
+                    partner_data += [formatted_response]
 
         # get socio-economical partners
         socio_eco_partner = row[4].strip()
         if socio_eco_partner != "":
             response = queryRE(socio_eco_partner)
             if response is not None:
-                for result in response["results"]:
-                    partner_data += [
-                        (
-                            result["siege"]["siret"],
-                            result["nom_complet"],
-                            result["nature_juridique"],
-                            result["siege"]["latitude"],
-                            result["siege"]["longitude"],
-                            result["siege"]["libelle_commune"],
-                            result["siege"]["commune"],
-                            project_name,  # project name
-                            False,  # project coordinator?
-                        )
-                    ]
+                formatted_response = formatReResponse(
+                    response, socio_eco_partner, project_name
+                )
+                if formatted_response is not None:
+                    partner_data += [formatted_response]
 
     # write data to file (comment out for use with observable framework data loaders)
-    with open("partners.csv", "w") as file:
+    with open("partners_aap2023.csv", "w") as file:
         writer = csv.writer(file)
         writer.writerows(partner_data)
 
