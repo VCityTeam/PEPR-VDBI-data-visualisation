@@ -1,9 +1,8 @@
 import logging
 import sys
 import csv
-import time
-import requests
 from utils import initDefaultLogger
+from nominatim_utils import queryNominatim
 
 
 def main():
@@ -17,6 +16,7 @@ def main():
     phase1_partner_data = []
     with open(PATH, mode="r") as file:
         reader = csv.reader(file)
+        reader.__next__()  # skip header
         for row in reader:
             phase1_partner_data += [row]
     # logging.debug(f"phase1_partner_data: {phase1_partner_data}")
@@ -35,6 +35,7 @@ def main():
             continue
 
         terrain_geodata = queryNominatim(terrain)
+        logging.debug(f"terrain_geodata from nominatim: {terrain_geodata}")
 
         if terrain_geodata is None:
             logging.warning(f"data not found for terrain: {terrain}")
@@ -44,6 +45,7 @@ def main():
             [
                 project_name,
                 terrain,
+                # terrain_geodata[0]["name"] if terrain_geodata else terrain,
                 terrain_geodata[0]["lat"] if terrain_geodata else None,
                 terrain_geodata[0]["lon"] if terrain_geodata else None,
             ]
@@ -52,47 +54,6 @@ def main():
     logging.info("Writing data to stdout")
     writer = csv.writer(sys.stdout)
     writer.writerows(partner_data)
-
-
-def queryNominatim(
-    query: str,
-    format: str = "json",
-    referer: str = "https://pepr-vdbi.fr/",
-    sleep: float = 1,
-) -> dict | None:
-    """Send a basic geocoding query to the https://nominatim.openstreetmap.org/search API.
-    Params:
-    - query: the search query to be sent
-    - format: the format of the response, default is json
-    - referer: the referer header to be sent with the request, default is
-        https://pepr-vdbi.fr/
-    - sleep: the number of seconds to sleep before sending the request to avoid rate
-        limiting
-    -----------
-    returns a dictionary of the request response if successful or None."""
-    logging.debug(f"Querying nominatim api with query: {query}")
-    time.sleep(sleep)
-    try:
-        response = requests.get(
-            url=(
-                f"https://nominatim.openstreetmap.org/search?q={query}&format={format}"
-            ),
-            headers={"Accept": "application/json", "Referer": referer},
-        )
-        response.raise_for_status()
-    except requests.exceptions.HTTPError as http_err:
-        logging.error(f"HTTP error occurred when querying nominatim api: {http_err}")
-        # raise http_err
-        print(http_err)
-        return None
-    except Exception as err:
-        logging.error(f"Other error occurred when querying nominatim api: {err}")
-        # raise err
-        print(err)
-        return None
-    else:
-        logging.debug(f"nominatim api response: {response}")
-        return response.json()
 
 
 if __name__ == "__main__":
