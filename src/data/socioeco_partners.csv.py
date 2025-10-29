@@ -39,7 +39,6 @@ def main():
             "siret": formatted_response[0],
             "siren": formatted_response[1],
             "nom_complet": formatted_response[2],
-            "label": formatted_response[3],
             "nature_juridique": formatted_response[4],
             "latitude": formatted_response[5],
             "longitude": formatted_response[6],
