@@ -122,7 +122,6 @@ group presentation to extract term frequency by group statistics.
 
 ```mermaid
 ---
-title: "Fig 1. Analysis Process"
 config:
   theme: neutral
 ---
@@ -159,6 +158,8 @@ stateDiagram-v2
     join2 --> [*]
 ```
 
+<figcaption>Fig 1. Analysis Process</figcaption>
+
 The following parameters were used to configure the Cortext tasks as of 19/12/2025.
 
 | Task                    | Parameter                | Value |
@@ -179,12 +180,12 @@ import {
   downloadSVGButton,
   downloadTableButton,
   cropText,
-} from "/components/utilities.js"
-import { Graph } from "/components/graph.js"
+} from "/components/utilities.js";
+import { Graph } from "/components/graph.js";
 import {
   freq_words,
   group_freq_words,
-  graph_config,
+  graph_config_workshop,
   entity_type_map,
   generateEntitiesPlot,
   column_title_map,
@@ -192,7 +193,7 @@ import {
   generateExtractedTermsPlot,
   extractedTermsHtmlTemplate,
   extractedTermsByGroupHtmlTemplate,
-} from "./js-2025-workshop-analysis.js"
+} from "./js-2025-analysis.js";
 ```
 
 ```sql id=nouns_by_group
@@ -230,12 +231,12 @@ are the most commonly used terms.
 | #projet                           | #métropole                        |
 | **#processus-de-co-construction** | **#processus-de-co-construction** |
 
-${new Graph({nodes: freq_words([...nouns])}, graph_config).getSVG()}
+${new Graph({nodes: freq_words([...nouns])}, graph_config_workshop).getSVG()}
 
 <!-- $ -->
 <figcaption>Fig 2. Top 10 terms by frequency</figcaption>
 
-${new Graph({nodes: group_freq_words([...nouns])}, graph_config).getSVG()}
+${new Graph({nodes: group_freq_words([...nouns])}, graph_config_workshop).getSVG()}
 
 <!-- $ -->
 <figcaption>Fig 3. Top 10 terms by group frequency</figcaption>
