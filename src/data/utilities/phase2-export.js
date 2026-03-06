@@ -4,7 +4,7 @@ import {
   pseudoanonymizeEntry,
   filterEmptyArray,
   toLowerPreservingAcronyms,
-} from '../../components/utilities.js'
+} from './data_utilities.js'
 import * as Plot from 'npm:@observablehq/plot'
 
 /**
