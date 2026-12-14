@@ -34,13 +34,13 @@ flowchart LR
     end
 ```
 
-## Visualization results
+## visualisation results
 
 - idea: calculate # of reserachers by etablissement
   - plot sorted graph with data divided by # of reserchers
   - look up a source
 
-Once integrated the following data visualizations are tested using components.
+Once integrated the following data visualisations are tested using components.
 
 ```js
 import {

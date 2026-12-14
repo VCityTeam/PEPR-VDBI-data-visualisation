@@ -9,9 +9,9 @@ sql:
 
 # Projets par terrain d'étude
 
-<div class="warning" label="Data visualization notice">
-  Data visualizations are unverified and errors may exist.
-  Consider these data visualizations as estimations and not a "ground truth".
+<div class="warning" label="Data visualisation notice">
+  Data visualisations are unverified and errors may exist.
+  Consider these data visualisations as estimations and not a "ground truth".
 </div>
 
 <!-- IMPORTS -->

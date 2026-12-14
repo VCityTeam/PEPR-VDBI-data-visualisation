@@ -15,12 +15,12 @@ import * as page from './aap-disciplines.js'
 import { sankeyDiagram, parallelSet } from '/components/sankey.js'
 ```
 
-<div class="warning" label="Data visualization notice">
+<div class="warning" label="Data visualisation notice">
   <ul>
     <li>Researchers with multiple disciplines or keywords are counted once per
     item unless otherwise specified</li>
     <li>Missing researcher data is not visualized by default.</li>
-    <li>Data has not yet been verified. Some visualizations may be incorrect.</li>
+    <li>Data has not yet been verified. Some visualisations may be incorrect.</li>
     <li>
       Bar charts use graded coloring based on a logarithmic scale
       (see CNU color legend).

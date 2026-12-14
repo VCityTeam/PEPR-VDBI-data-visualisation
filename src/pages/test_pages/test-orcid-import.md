@@ -21,7 +21,7 @@ flowchart TD
   D --> E((( )))
 ```
 
-# Visualization results
+# visualisation results
 
 ```js
 import { searchOrcid } from '/components/orcid.js'

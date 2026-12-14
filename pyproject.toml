@@ -1,7 +1,7 @@
 [project]
 name = "pepr-vdbi-observable"
 version = "0.1.0"
-description = "Data visualization tests for the Programmes et Équipements Prioritaires de Recherche - Ville Durable et Bâtiment Innovant (PEPR VDBI) veille"
+description = "Data visualisation tests for the Programmes et Équipements Prioritaires de Recherche - Ville Durable et Bâtiment Innovant (PEPR VDBI) veille"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

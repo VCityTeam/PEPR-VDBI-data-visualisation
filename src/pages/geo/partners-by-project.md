@@ -19,9 +19,9 @@ import * as geo from './aap-cartography.js'
 import * as projections from '/components/projection-map.js'
 ```
 
-<div class="warning" label="Data visualization notice">
-  Data visualizations are unverified and errors may exist.
-  Consider these data visualizations as estimations and not a "ground truth".
+<div class="warning" label="Data visualisation notice">
+  Data visualisations are unverified and errors may exist.
+  Consider these data visualisations as estimations and not a "ground truth".
 </div>
 
 <!-- DATA IMPORT -->

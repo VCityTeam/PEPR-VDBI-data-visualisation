@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project overview
 
-This is an [Observable Framework](https://observablehq.com/framework) project that builds data-visualization
+This is an [Observable Framework](https://observablehq.com/framework) project that builds data-visualisation
 dashboards and reports for PEPR VDBI (Programmes et Équipements Prioritaires de Recherche - Ville Durable et
 Bâtiment Innovant), a French research program. Pages are Markdown files with embedded JS/SQL that render D3 /
 Observable Plot charts against data produced by build-time data loaders.
@@ -66,7 +66,7 @@ missing, that's expected in this environment; don't try to work around the restr
 
 ### Components (`src/components/`)
 
-Shared JS modules imported by pages via `/components/<name>.js`. Organized by chart/visualization type rather
+Shared JS modules imported by pages via `/components/<name>.js`. Organized by chart/visualisation type rather
 than by page — `graph.js` (force-directed/property graphs, largest module), `projection-map.js` (D3 geo
 projections + choropleth marks for France/Italy/IDF region presets), `sankey.js`, `chord.js`, `pie-chart.js`,
 `bubble-chart.js`, `radial-dendrogram.js`, `zoomable-sunburst.js`, `cloud.js` (word clouds), `cnu.js`,
@@ -76,7 +76,7 @@ projections + choropleth marks for France/Italy/IDF region presets), `sankey.js`
 pages. Functions use JSDoc comments; `npm run jsdoc` renders these into `jsdoc/`.
 
 `force-layout-simulation-worker.js` is a Web Worker used to offload force-simulation layout computation from
-graph visualizations.
+graph visualisations.
 
 ### Two project phases
 

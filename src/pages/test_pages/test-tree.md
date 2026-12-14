@@ -74,9 +74,9 @@ const productData = resolveProjectEntities(getProductSheet(workbook2))
 display(productData)
 ```
 
-## Visualization results
+## visualisation results
 
-Once integrated the following information is desired for visualization:
+Once integrated the following information is desired for visualisation:
 
 - lab names
 - ERC disciplines

@@ -15,9 +15,9 @@ sql:
 > [!CAUTION]
 > Some partner data sources are currently deprecated.
 
-<div class="warning" label="Data visualization notice">
-  Data visualizations are unverified and errors may exist. Regard these data
-  visualizations as estimations and not a "ground truth".
+<div class="warning" label="Data visualisation notice">
+  Data visualisations are unverified and errors may exist. Regard these data
+  visualisations as estimations and not a "ground truth".
 </div>
 
 <div class="grid grid-cols-4">

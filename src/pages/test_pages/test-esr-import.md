@@ -57,7 +57,7 @@ French geocoding service:
   </ul>
 </div>
 
-# Visualization results
+# visualisation results
 
 ```js
 // const research_structures_json = FileAttachment("/data/fr-esr-structures-recherche-publiques-actives.json").json();

@@ -470,7 +470,7 @@ const researcher_force_graph = forceGraph(filtered_researcher_triples, {
 })
 ```
 
-<div class="warning" label="Data visualization notice">
+<div class="warning" label="Data visualisation notice">
   <ul>
     <li>Researchers in multiple projects are counted once per project.</li>
     <li>Researchers with multiple disciplines are counted once per discipline.</li>
@@ -478,7 +478,7 @@ const researcher_force_graph = forceGraph(filtered_researcher_triples, {
       Missing researcher data is not visualized by default.
       This includes researchers that could not be geolocated.
     </li>
-    <li>Data has not yet been verified. Some visualizations may be incorrect.</li>
+    <li>Data has not yet been verified. Some visualisations may be incorrect.</li>
   </ul>
 </div>
 

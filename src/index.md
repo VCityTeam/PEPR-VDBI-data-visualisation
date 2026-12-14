@@ -48,7 +48,7 @@ style: /css/vdbi-page.css
 <div class="hero">
   <h1>PEPR VDBI Dashboards</h1>
   <h2>
-    Welcome to the data visualization tests for PEPR Ville Durable & Bâtiment Innovant
+    Welcome to the data visualisation tests for PEPR Ville Durable & Bâtiment Innovant
     project! Use the menu on the left to explore each Dashboard. Edit&nbsp;
     <code style="font-size: 90%;">docs/index.md</code> to change this page.
   </h2>
@@ -59,7 +59,7 @@ style: /css/vdbi-page.css
 
 ## Context
 
-Here is an overview of what data is visualized and the mechanisms for used for data visualization.
+Here is an overview of what data is visualized and the mechanisms for used for data visualisation.
 
 ```mermaid
 ---

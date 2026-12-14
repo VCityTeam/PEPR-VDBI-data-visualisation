@@ -37,9 +37,9 @@ flowchart TD
     end
 ```
 
-## Visualization results
+## visualisation results
 
-Once integrated the following data visualizations are tested using components.
+Once integrated the following data visualisations are tested using components.
 
 First a component for transforming the Workbook data is imported, followed by
 the reading and storing of the Workbook itself.

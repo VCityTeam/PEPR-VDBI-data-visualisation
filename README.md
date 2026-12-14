@@ -1,4 +1,4 @@
-# Data Visualization
+# Data visualisation
 
 This is an [Observable Framework](https://observablehq.com/framework) project.
 Before running, you must have the following prerequisites installed:
