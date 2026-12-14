@@ -7,3 +7,4 @@ jsdoc
 .venv
 *.local.*
 .claude/*
+.env
