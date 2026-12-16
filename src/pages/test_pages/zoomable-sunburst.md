@@ -8,7 +8,7 @@ sql:
 
 <div style="color: grey; font: 13px/25.5px var(--sans-serif); text-transform: uppercase;">
   <h1 style="display: none;">Zoomable sunburst</h1>
-  <a href="https://d3js.org/">D3</a> › <a href="/@d3/gallery">Gallery</a>
+  <a href="https://d3js.org/">D3</a> › <a href="https://d3js.org/@d3/gallery">Gallery</a>
 </div>
 
 # Test of [Zoomable sunburst](https://observablehq.com/@d3/zoomable-sunburst?collection=@d3/d3-hierarchy)

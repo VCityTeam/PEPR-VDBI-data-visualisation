@@ -1,7 +1,6 @@
 import { filter } from 'd3'
 import { nameByRace } from 'fantasy-name-generator'
 import pino from 'pino'
-import { randomBytes } from 'crypto'
 
 /**
  * Build a pino logger configuration for a data loader, writing
@@ -132,7 +131,12 @@ export async function fetchCsv(url) {
 export function anonymizeEntry() {
   // return Math.random().toString(36).substring(2, 15)
 
-  return randomBytes(16).toString('hex')
+  // Web Crypto API: global in browsers and in Node >= 19, so this module also
+  // works when imported client-side by pages (a bare `crypto` import cannot be
+  // resolved by Observable Framework's npm bundler).
+  return Array.from(globalThis.crypto.getRandomValues(new Uint8Array(16)), (b) =>
+    b.toString(16).padStart(2, '0'),
+  ).join('')
 }
 
 /**

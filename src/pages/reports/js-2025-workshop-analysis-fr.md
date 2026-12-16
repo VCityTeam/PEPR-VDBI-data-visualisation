@@ -442,13 +442,13 @@ plus pertinente.
 }
 ```
 
-### 5.1. [Cortext documentation: Named Entity Recognition](https://docs.cortext.net/named-entity-recognizer/)
+**5.1. [Cortext documentation: Named Entity Recognition](https://docs.cortext.net/named-entity-recognizer/)**
 
-### 5.2. [Cortext documentation: (Multi)Term extraction](https://docs.cortext.net/lexical-extraction/)
+**5.2. [Cortext documentation: (Multi)Term extraction](https://docs.cortext.net/lexical-extraction/)**
 
-### 5.3. [Word Error Rate](https://en.wikipedia.org/wiki/Word_error_rate)
+**5.3. [Word Error Rate](https://en.wikipedia.org/wiki/Word_error_rate)**
 
-### 5.4. [Stanza](https://stanfordnlp.github.io/stanza/)
+**5.4. [Stanza](https://stanfordnlp.github.io/stanza/)**
 
 ```bibtex
 @InProceedings{manning-EtAl:2014:P14-5,
