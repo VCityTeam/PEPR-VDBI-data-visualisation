@@ -2,13 +2,13 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "update": "npm i && uv sync",
+    "install": "npm i && uv sync",
     "clean": "npm run clean-cache && npm run clean-dist && npm run clean-dependencies",
-    "clean-cache": "rm -rf src/.observablehq/cache/data",
-    "clean-dist": "rm -rf dist",
-    "clean-dependencies": "rm -rf .venv && rm -rf node_modules",
+    "clean-cache": "rimraf src/.observablehq/cache",
+    "clean-dist": "rimraf dist",
+    "clean-dependencies": "rimraf .venv && rimraf node_modules",
     "lint": "npx eslint .",
-    "build": "rm -rf dist && BUILD_ENV=production observable build",
+    "build": "npm run clean-dist && BUILD_ENV=production observable build",
     "jsdoc": "jsdoc ./src/components/* -d jsdoc/",
     "dev": "BUILD_ENV=development observable preview",
     "serve": "npx http-server dist",
@@ -33,12 +33,16 @@
     "uuid": "^13.0.0"
   },
   "engines": {
-    "node": ">=24.0.0"
+    "node": ">=18.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.17.0",
     "eslint": "^10.8.0",
     "globals": "^15.14.0",
-    "jsdoc": "^4.0.4"
+    "jsdoc": "^4.0.4",
+    "rimraf": "^5.0.5"
+  },
+  "allowScripts": {
+    "esbuild@0.27.7": true
   }
 }

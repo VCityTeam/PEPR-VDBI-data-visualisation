@@ -1,9 +1,10 @@
 .DS_Store
-dist/
-src/.observablehq/cache/
+/dist/
 node_modules/
 yarn-error.log
 jsdoc
 .venv
 *.local.*
 .env
+*.log
+__pycache__/

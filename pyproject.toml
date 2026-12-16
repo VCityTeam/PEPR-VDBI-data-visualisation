@@ -14,8 +14,12 @@ dependencies = [
     "tqdm>=4.67.2",
 ]
 
-[tool.pyrefly]
-project-includes = [
-    "src/data", "src/data/utilities"
+# Needed for docker environment
+[tool.uv]
+required-environments = [
+    "sys_platform == 'linux' and platform_machine == 'x86_64'"
 ]
+
+[tool.pyrefly]
+project-includes = ["src/data", "src/data/utilities"]
 python-interpreter-path = ".venv/bin/python3"
