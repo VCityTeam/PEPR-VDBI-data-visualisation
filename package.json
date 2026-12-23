@@ -2,7 +2,7 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "install": "npm i && uv sync",
+    "sync": "npm i && uv sync",
     "clean": "npm run clean-cache && npm run clean-dist && npm run clean-dependencies",
     "clean-cache": "rimraf src/.observablehq/cache",
     "clean-dist": "rimraf dist",

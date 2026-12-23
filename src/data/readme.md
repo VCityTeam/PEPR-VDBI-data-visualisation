@@ -5,6 +5,20 @@ This directory contains input data or scripts for integrating data sources
 using observable. Refer to the respective [observable dashboard or markdown documentation](../)
 for specific data loader documentation.
 
+## Environment variables
+
+Data loaders that require an ORCiD or Grist API key require you have a
+file named `.env` in this directory with the following contents:
+
+```bash
+# ORCiD API
+CLIENT_ID="MY_APP_ID"
+CLIENT_SECRET="MY_APP_SECRET"
+
+# GRIST API
+GRIST_TOKEN="MY_GRIST_API_KEY"
+```
+
 ## Running dataloaders manually
 
 To install Python dataloader dependencies, [install uv](https://docs.astral.sh/uv/getting-started/installation/)

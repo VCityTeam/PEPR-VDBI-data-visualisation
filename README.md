@@ -15,6 +15,9 @@ uv sync
 source .venv/bin/activate
 ```
 
+Several data loaders require API keys. Set an environment file following the
+[data folder readme](./src/data/readme.md) to enable them.
+
 To start the local preview server, run:
 
 ```bash
@@ -58,12 +61,13 @@ Observable Framework uses [file-based routing](https://observablehq.com/framewor
 
 ## Command reference
 
-| Command               | Description                                          |
-| --------------------- | ---------------------------------------------------- |
-| `npm run install`     | Install or reinstall dependencies (including python) |
-| `npm run dev`         | Start local preview server                           |
-| `npm run build`       | Build your static site, generating `./dist`          |
-| `npm run build-jsdoc` | Build JavaScript documentation                       |
-| `npm run deploy`      | Deploy your project to Observable                    |
-| `npm run clean`       | Clear the local data loader cache                    |
-| `npm run observable`  | Run commands like `observable help`                  |
+| Command               | Description                                        |
+| --------------------- | -------------------------------------------------- |
+| `npm install`         | Install or reinstall dependencies                  |
+| `npm run sync`        | Install or reinstall all dependencies (npm+python) |
+| `npm run dev`         | Start local preview server                         |
+| `npm run build`       | Build your static site, generating `./dist`        |
+| `npm run build-jsdoc` | Build JavaScript documentation                     |
+| `npm run deploy`      | Deploy your project to Observable                  |
+| `npm run clean`       | Clear the local data loader cache                  |
+| `npm run observable`  | Run commands like `observable help`                |

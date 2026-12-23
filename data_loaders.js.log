@@ -1,0 +1,3 @@
+[2026-12-17 15:34:39.005] INFO (grist api utility/144889): HTTP request with: https://grist.numerique.gouv.fr/api/docs/oUjutoUDF9xP29sxnd6SNX/download
+[2026-12-17 15:34:39.006] ERROR (grist api utility/144889): Failed to download Grist document oUjutoUDF9xP29sxnd6SNX: Error: ENOENT: no such file or directory, open '.env'
+[2026-12-17 15:36:10.390] INFO (grist api utility/145344): HTTP request with: https://grist.numerique.gouv.fr/api/docs/oUjutoUDF9xP29sxnd6SNX/download
